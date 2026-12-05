@@ -2,7 +2,7 @@
 
 # Onionvuln-Ai
 
-**Private record search. Masked by default, logged by design.**
+**Code as a Onionvuln-ai auto coder to manage repo and all of apt-6.**
 
 [![GitHub](https://img.shields.io/badge/GitHub-apt--6-181717?logo=github)](https://github.com/apt-6)
 
