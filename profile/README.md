@@ -19,6 +19,7 @@ mind — no scraped personal data, no leaked records, no exploitation tooling.
 | Project | What it does | Stack |
 | --- | --- | --- |
 | [**masklog**](https://github.com/apt-6/masklog) | Detects and masks secrets and PII in files and logs before you share them | Python |
+| [**linkclean**](https://github.com/apt-6/linkclean) | Strips tracking parameters and redacts secrets from URLs before you share them | Python |
 
 ## Principles
 
