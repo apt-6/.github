@@ -26,6 +26,15 @@ uploaded, stored or tracked.
 | [**jsonfmt**](https://apt-6.github.io/tools/#jsonfmt) | Formats, validates and minifies JSON locally. |
 | [**passgen**](https://apt-6.github.io/tools/#passgen) | Generates strong passwords with a secure random source. |
 
+## Inspect a suspicious link
+
+**[PHISHLENS](https://apt-6.github.io/phishlens/)** reads a URL the way a machine
+does: it splits the address into its real parts, decodes lookalike hosts
+(homoglyphs, punycode, mixed alphabets) and explains every phishing signal with
+a 0–100 risk score. Batch mode checks a list and exports CSV or JSON. It never
+fetches the URL you paste, so nothing is uploaded and the destination is never
+contacted.
+
 ## Browse the directory
 
 **[ATLAS](https://apt-6.github.io/atlas/)** is a searchable index of OSINT,
@@ -47,6 +56,7 @@ mind — no scraped personal data, no leaked records, no exploitation tooling.
 | Project | What it does | Stack |
 | --- | --- | --- |
 | [**atlas**](https://github.com/apt-6/atlas) | Curated, searchable directory of security research resources | JavaScript, Python |
+| [**phishlens**](https://github.com/apt-6/phishlens) | In-browser URL threat inspector with explainable phishing signals | JavaScript |
 | [**tools**](https://github.com/apt-6/tools) | Browser toolbox hosted on GitHub Pages — redact, clean, format, generate | JavaScript |
 | [**masklog**](https://github.com/apt-6/masklog) | Detects and masks secrets and PII in files and logs before you share them | Python |
 | [**linkclean**](https://github.com/apt-6/linkclean) | Strips tracking parameters and redacts secrets from URLs before you share them | Python |
