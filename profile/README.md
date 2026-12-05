@@ -25,6 +25,16 @@ uploaded, stored or tracked.
 | [**jsonfmt**](https://apt-6.github.io/tools/#jsonfmt) | Formats, validates and minifies JSON locally. |
 | [**passgen**](https://apt-6.github.io/tools/#passgen) | Generates strong passwords with a secure random source. |
 
+## Browse the directory — 6,767 curated resources
+
+**[ATLAS](https://apt-6.github.io/atlas/)** is a searchable index of OSINT,
+threat-intelligence, dark-web monitoring and privacy resources. Ten categories,
+sixteen resource types, duplicate-free, with a reviewed submission flow.
+
+- Search by title, host, description, category or type.
+- Filter by category, type or `.onion` host; deep-link any filtered view.
+- Submit a link from the site — it is validated and de-duplicated before review.
+
 ## What we build
 
 Open, defensive security tooling that helps people handle sensitive data without
@@ -35,6 +45,7 @@ mind — no scraped personal data, no leaked records, no exploitation tooling.
 
 | Project | What it does | Stack |
 | --- | --- | --- |
+| [**atlas**](https://github.com/apt-6/atlas) | Curated, searchable directory of 6,767 security research resources | JavaScript, Python |
 | [**tools**](https://github.com/apt-6/tools) | Browser toolbox hosted on GitHub Pages — redact, clean, format, generate | JavaScript |
 | [**masklog**](https://github.com/apt-6/masklog) | Detects and masks secrets and PII in files and logs before you share them | Python |
 | [**linkclean**](https://github.com/apt-6/linkclean) | Strips tracking parameters and redacts secrets from URLs before you share them | Python |
