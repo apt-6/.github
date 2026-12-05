@@ -8,6 +8,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-apt--6-181717?logo=github)](https://github.com/apt-6)
 [![Browser tools](https://img.shields.io/badge/try-browser%20tools-54e3a1?logo=githubpages&logoColor=060b1c)](https://apt-6.github.io/tools/)
+[![ATLAS directory](https://img.shields.io/badge/browse-ATLAS%20directory-d9a441?logo=readthedocs&logoColor=0a0b0d)](https://apt-6.github.io/atlas/)
 
 </div>
 
