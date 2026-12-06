@@ -11,7 +11,30 @@
 [![ATLAS directory](https://img.shields.io/badge/browse-ATLAS%20directory-d9a441?logo=readthedocs&logoColor=0a0b0d)](https://apt-6.github.io/atlas/)
 [![PHISHLENS](https://img.shields.io/badge/inspect-PHISHLENS-e0654a?logo=googlelens&logoColor=0a0908)](https://apt-6.github.io/phishlens/)
 
+[![license: MIT](https://img.shields.io/badge/license-MIT-d9a441)](https://github.com/apt-6/phishlens/blob/main/LICENSE)
+[![telemetry: none](https://img.shields.io/badge/telemetry-none-54e3a1)](https://github.com/apt-6/.github/blob/main/SECURITY.md)
+[![runtime deps: 0](https://img.shields.io/badge/CLI%20runtime%20deps-0-54e3a1)](https://github.com/apt-6/masklog)
+
 </div>
+
+## Start here
+
+Pick the situation, not the product. Every browser tool runs entirely on the
+page you already have open: nothing is installed, nothing is uploaded, and the
+page still works offline after the first load.
+
+| If you are about to... | Open |
+| --- | --- |
+| paste a log into a ticket or a chat | [**masklog**](https://apt-6.github.io/tools/#masklog) — masks secrets and PII first |
+| share a link someone sent you | [**linkclean**](https://apt-6.github.io/tools/#linkclean) — drops tracking parameters and tokens |
+| decide whether a link is a phishing attempt | [**PHISHLENS**](https://apt-6.github.io/phishlens/) — explains every structural red flag |
+| find a tool you half remember | [**ATLAS**](https://apt-6.github.io/atlas/) — 6,700+ searchable resources |
+
+```bash
+# and if you live in a terminal, two of them are single-command CLIs
+pip install masklog    # mask secrets and PII in logs
+pip install linkclean  # strip tracking and secrets from URLs
+```
 
 ## Live sites
 
@@ -58,6 +81,10 @@ decodes lookalike hosts and explains every phishing signal with a 0–100 score.
 - **Private by design** — it never fetches the URL you paste, never stores input and makes
   no network requests.
 
+Start with something deliberately wrong, such as
+`https://paypal.com.secure-login.example/verify?token=1`, and read the breakdown
+underneath the score.
+
 ## ATLAS
 
 **https://apt-6.github.io/atlas/**
@@ -97,9 +124,25 @@ mind — no scraped personal data, no leaked records, no exploitation tooling.
 
 ## Get involved
 
-- Read a project's `CONTRIBUTING.md` and open an issue.
-- Found a vulnerability? Follow the project's `SECURITY.md` — please do not open a
-  public issue with sensitive details.
+- Read [CONTRIBUTING.md](https://github.com/apt-6/.github/blob/main/CONTRIBUTING.md).
+  Every project states its exact test command, and none of them needs a build step.
+- Found a vulnerability? Follow [SECURITY.md](https://github.com/apt-6/.github/blob/main/SECURITY.md)
+  — private reporting, never a public issue.
+- Not sure where something belongs? [SUPPORT.md](https://github.com/apt-6/.github/blob/main/SUPPORT.md)
+  says what we can and cannot help with.
+- Add a resource to ATLAS or report a bad one from the site itself; the form
+  opens a prefilled issue that CI validates before a maintainer sees it.
+
+## If this is useful
+
+Starring a repository is the only signal that tells other people the tool is
+worth their time. If one of these saved you a paste, a scramble or a leaked key:
+
+[**★ star phishlens**](https://github.com/apt-6/phishlens) ·
+[**★ star atlas**](https://github.com/apt-6/atlas) ·
+[**★ star tools**](https://github.com/apt-6/tools) ·
+[**★ star masklog**](https://github.com/apt-6/masklog) ·
+[**★ star linkclean**](https://github.com/apt-6/linkclean)
 
 ---
 
