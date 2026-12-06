@@ -31,9 +31,9 @@ page still works offline after the first load.
 | find a tool you half remember | [**ATLAS**](https://apt-6.github.io/atlas/) — 6,700+ searchable resources |
 
 ```bash
-# and if you live in a terminal, two of them are single-command CLIs
-pip install masklog    # mask secrets and PII in logs
-pip install linkclean  # strip tracking and secrets from URLs
+# if you live in a terminal: clone once, install locally (no PyPI package yet)
+git clone https://github.com/apt-6/masklog   && pip install ./masklog    # mask secrets and PII in logs
+git clone https://github.com/apt-6/linkclean && pip install ./linkclean  # strip tracking and secrets from URLs
 ```
 
 ## Live sites
