@@ -1,0 +1,12 @@
+blank_issues_enabled: false
+
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/apt-6/.github/security/advisories/new
+    about: Private reporting only. Never open a public issue for a vulnerability or an unredacted secret.
+  - name: Ask a question
+    url: https://github.com/apt-6/.github/discussions
+    about: How something works, why a result came out the way it did, or an idea that is not a concrete request yet.
+  - name: Read the support policy
+    url: https://github.com/apt-6/.github/blob/main/SUPPORT.md
+    about: What we can help with, what we cannot, and how fast to expect a reply.
