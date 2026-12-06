@@ -1,0 +1,68 @@
+name: Feature request
+description: Propose a change in behaviour or a new capability.
+title: "feat: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before proposing a feature, check the six rules in
+        [CONTRIBUTING.md](https://github.com/apt-6/.github/blob/main/CONTRIBUTING.md):
+        no network from browser tools, no storage of user input, no runtime
+        dependencies in the CLIs, no generated artwork, no real data in
+        examples, and tests with every behaviour change.
+  - type: dropdown
+    id: project
+    attributes:
+      label: Which project?
+      options:
+        - phishlens
+        - atlas
+        - tools
+        - linkclean
+        - masklog
+        - the organisation itself
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What are you trying to do that is awkward or impossible today? Describe the situation, not the solution.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What you would like to see
+      description: The smallest change that solves the problem above.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives you considered
+      description: Existing flags, another tool, or doing nothing. Optional but useful.
+    validations:
+      required: false
+  - type: dropdown
+    id: cost
+    attributes:
+      label: What would this cost?
+      description: Be honest. It is the first thing a maintainer will ask.
+      options:
+        - No new dependency and no network access
+        - A new dependency, which I will justify
+        - It would need a network request or storage, so it belongs in a CLI rather than the browser tools
+        - I am not sure
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues and discussions for this idea.
+          required: true
+        - label: I am willing to open a pull request for it, or I understand it may be declined for scope.
+          required: false
