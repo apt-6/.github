@@ -1,0 +1,91 @@
+name: Bug report
+description: Something does not behave the way the README says it does.
+title: "bug: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Not for security problems.** If this could be exploited, or a secret
+        was not redacted, use [private reporting](https://github.com/apt-6/.github/security/advisories/new)
+        instead of this form.
+
+        Please also redact real tokens, email addresses and personal data from
+        anything you paste below. If it is a redaction bug, describe the shape
+        of the input rather than pasting the secret.
+  - type: dropdown
+    id: project
+    attributes:
+      label: Which project is affected?
+      description: If you are unsure, pick "not sure" and say where you saw it.
+      options:
+        - phishlens
+        - atlas
+        - tools
+        - linkclean
+        - masklog
+        - not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: surface
+    attributes:
+      label: How are you using it?
+      options:
+        - the hosted site on GitHub Pages
+        - the command line, installed with pip
+        - the command line, from a source checkout
+        - a self-hosted copy of the static site
+        - CI or a workflow in this organisation
+        - something else
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      description: A release tag, a commit hash, or the date you last pulled. For the CLIs, the Python version helps too.
+      placeholder: "e.g. v0.1.0, Python 3.11.9, Chrome 131"
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: The actual behaviour, including any error output or exit code.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected instead
+      description: If the README promised something different, quote the sentence.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Smallest reproduction
+      description: The shortest input and the exact steps. For a URL or log problem, use an address from RFC 2606 or the RFC 5737 documentation ranges.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+      description: Screenshots, network panel output, related issues. Optional.
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues and discussions for this.
+          required: true
+        - label: I removed real credentials, tokens and personal data from this report.
+          required: true
+        - label: This is not a security vulnerability (those go through private reporting).
+          required: true
